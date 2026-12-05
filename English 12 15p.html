@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ÔN KIỂM TRA CUỐI KỲ 1 - TIẾNG ANH 12 | GV: ĐẶNG THANH BÌNH</title>
+    <style>
+        :root {
+            --primary: #1d4ed8;
+            --primary-dark: #1e40af;
+            --primary-light: #eff6ff;
+            --success: #15803d;
+            --success-bg: #dcfce7;
+            --danger: #b91c1c;
+            --danger-bg: #fee2e2;
+            --warning: #b45309;
+            --warning-bg: #fef3c7;
+            --bg: #f1f5f9;
+            --card: #ffffff;
+            --text: #0f172a;
+            --muted: #475569;
+            --border: #cbd5e1;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.55;
+            padding-bottom: 90px;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        /* Header & Badges */
+        .card {
+            background: var(--card);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+            margin-bottom: 16px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .badge-exam {
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 0.78rem;
+            padding: 5px 12px;
+            border-radius: 999px;
+            border: 1px solid #bfdbfe;
+            letter-spacing: 0.3px;
+        }
+
+        .badge-connected {
+            background: var(--success-bg);
+            color: var(--success);
+            font-weight: 700;
+            font-size: 0.78rem;
+            padding: 5px 12px;
+            border-radius: 999px;
+            border: 1px solid #86efac;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .dot-live {
+            width: 8px;
+            height: 8px;
+            background: #16a34a;
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulse 1.6s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            50% { transform: scale(1.25); opacity: 1; }
+            100% { transform: scale(0.95); opacity: 0.8; }
+        }
+
+        h1.exam-title {
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 6px;
+        }
+
+        .exam-subtitle {
+            font-size: 0.92rem;
+            color: var(--muted);
+            margin-bottom: 16px;
+        }
+
+        /* Info Grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 12px 8px;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .info-item span {
+            display: block;
+            font-size: 0.75rem;
+            color: var(--muted);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .info-item strong {
+            display: block;
+            font-size: 0.95rem;
+            color: var(--primary);
+            font-weight: 800;
+            margin-top: 2px;
+        }
+
+        /* Rules Box */
+        .rules-box {
+            background: var(--warning-bg);
+            border-left: 4px solid #d97706;
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin-bottom: 18px;
+        }
+
+        .rules-box h3 {
+            font-size: 0.95rem;
+            color: #92400e;
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+
+        .rules-box ul {
+            padding-left: 18px;
+            font-size: 0.88rem;
+            color: #78350f;
+        }
+
+        .rules-box li {
+            margin-bottom: 4px;
+        }
+
+        /* Form Inputs */
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            font-size: 0.92rem;
+            margin-bottom: 6px;
+            color: var(--text);
+        }
+
+        .form-group label span {
+            color: var(--danger);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 16px;
+            font-size: 1rem;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            outline: none;
+            transition: border-color 0.2s;
+            background: #fff;
+        }
+
+        .form-control:focus {
+            border-color: var(--primary);
+        }
+
+        .btn-primary {
+            width: 100%;
+            padding: 16px;
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: #fff;
+            background: var(--primary);
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(29, 78, 216, 0.25);
+            transition: background 0.2s, transform 0.1s;
+            margin-top: 6px;
+        }
+
+        .btn-primary:active {
+            transform: scale(0.99);
+            background: var(--primary-dark);
+        }
+
+        /* Sticky Exam Header */
+        .sticky-bar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid #cbd5e1;
+            padding: 10px 16px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .sticky-inner {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .status-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+            gap: 8px;
+        }
+
+        .student-tag {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 45%;
+        }
+
+        .timer-box {
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 1rem;
+            padding: 4px 12px;
+            border-radius: 8px;
+            border: 1px solid #93c5fd;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .timer-box.urgent {
+            background: var(--danger-bg);
+            color: var(--danger);
+            border-color: #fca5a5;
+            animation: pulse 1s infinite;
+        }
+
+        .cheat-badge {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 4px 8px;
+            border-radius: 8px;
+            background: #f1f5f9;
+            color: var(--muted);
+            border: 1px solid #cbd5e1;
+        }
+
+        .cheat-badge.warned {
+            background: var(--danger-bg);
+            color: var(--danger);
+            border-color: #fca5a5;
+        }
+
+        /* Question Navigation Pills */
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 4px;
+        }
+
+        .nav-pill {
+            padding: 6px 0;
+            font-size: 0.8rem;
+            font-weight: 700;
+            border-radius: 6px;
+            border: 1px solid #cbd5e1;
+            background: #fff;
+            color: var(--muted);
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .nav-pill.answered {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+        }
+
+        /* Question Cards */
+        .instruction-banner {
+            background: #e0f2fe;
+            border: 1px solid #bae6fd;
+            color: #0369a1;
+            padding: 12px 14px;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            font-style: italic;
+            margin-bottom: 14px;
+        }
+
+        .question-card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 18px;
+            margin-bottom: 14px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+            scroll-margin-top: 105px;
+        }
+
+        .q-header {
+            font-weight: 800;
+            color: var(--primary);
+            font-size: 0.95rem;
+            margin-bottom: 6px;
+        }
+
+        .q-stem {
+            font-size: 1.02rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 14px;
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .option-btn {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            width: 100%;
+            text-align: left;
+            padding: 14px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            background: #f8fafc;
+            cursor: pointer;
+            font-size: 0.98rem;
+            color: var(--text);
+            transition: all 0.15s;
+            min-height: 54px;
+        }
+
+        .option-btn:active {
+            transform: scale(0.99);
+        }
+
+        .option-btn.selected {
+            border-color: var(--primary);
+            background: var(--primary-light);
+            font-weight: 600;
+        }
+
+        .opt-letter {
+            flex-shrink: 0;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #fff;
+            border: 1.5px solid #94a3b8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 0.9rem;
+            color: var(--text);
+        }
+
+        .option-btn.selected .opt-letter {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+        }
+
+        /* Result & Review Styles */
+        .score-hero {
+            text-align: center;
+            padding: 24px 16px;
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: #fff;
+            border-radius: 16px;
+            margin-bottom: 16px;
+        }
+
+        .score-number {
+            font-size: 3.2rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin: 8px 0;
+        }
+
+        .sync-status {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-top: 10px;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .option-btn.review-correct {
+            border-color: #16a34a !important;
+            background: #dcfce7 !important;
+            color: #14532d !important;
+            font-weight: 700;
+        }
+
+        .option-btn.review-correct .opt-letter {
+            background: #16a34a !important;
+            color: #fff !important;
+            border-color: #16a34a !important;
+        }
+
+        .option-btn.review-wrong {
+            border-color: #dc2626 !important;
+            background: #fee2e2 !important;
+            color: #7f1d1d !important;
+        }
+
+        .option-btn.review-wrong .opt-letter {
+            background: #dc2626 !important;
+            color: #fff !important;
+            border-color: #dc2626 !important;
+        }
+
+        .explanation-box {
+            margin-top: 12px;
+            padding: 12px 14px;
+            background: #f8fafc;
+            border-left: 4px solid var(--primary);
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: #334155;
+        }
+
+        /* Alert Modal */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.65);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            padding: 16px;
+        }
+
+        .modal-box {
+            background: #fff;
+            border-radius: 16px;
+            padding: 22px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+
+    <!-- MÀN HÌNH 1: ĐĂNG NHẬP & QUY ĐỊNH -->
+    <div id="start-screen" class="container">
+        <div class="card">
+            <div class="badge-group">
+                <span class="badge-exam">ÔN KIỂM TRA CUỐI KỲ 1</span>
+                <span class="badge-connected"><span class="dot-live"></span> Đã kết nối bảng điểm GV - ĐẶNG THANH BÌNH</span>
+            </div>
+
+            <h1 class="exam-title">TIẾNG ANH 12 – ÔN TẬP CUỐI HỌC KỲ 1</h1>
+            <p class="exam-subtitle">Chuyên đề: Viết lại câu đồng nghĩa & Kết hợp câu (Sentence Transformation & Combination)</p>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <span>Số câu hỏi</span>
+                    <strong>10 CÂU</strong>
+                </div>
+                <div class="info-item">
+                    <span>Thời gian</span>
+                    <strong>15 PHÚT CHO 10 CÂU</strong>
+                </div>
+                <div class="info-item">
+                    <span>Thang điểm</span>
+                    <strong>10 ĐIỂM</strong>
+                </div>
+            </div>
+
+            <div class="rules-box">
+                <h3>⚠️ QUY ĐỊNH PHÒNG THI TRỰC TUYẾN</h3>
+                <ul>
+                    <li><strong>Đồng hồ thời gian thực:</strong> Hệ thống đếm ngược 15 phút ngay khi vào thi và tự động nộp bài khi hết giờ.</li>
+                    <li><strong>Tự động lưu nháp:</strong> Đáp án đang chọn được tự động lưu trên máy, không mất bài nếu lỡ tải lại trang.</li>
+                    <li><strong>Chống gian lận & Xáo trộn:</strong> Thứ tự câu hỏi và 4 đáp án A, B, C, D được xáo trộn ngẫu nhiên cho từng học sinh. Hệ thống tự động ghi nhận <strong>số lần rời màn hình / chuyển ứng dụng</strong> gửi về bảng điểm giáo viên.</li>
+                </ul>
+            </div>
+
+            <div class="form-group">
+                <label for="student-name">Họ và Tên học sinh <span>*</span></label>
+                <input type="text" id="student-name" class="form-control" placeholder="Ví dụ: Nguyễn Văn An" autocomplete="name">
+            </div>
+
+            <div class="form-group">
+                <label for="student-class">Lớp <span>*</span></label>
+                <input type="text" id="student-class" class="form-control" placeholder="Ví dụ: 12A9" autocomplete="off">
+            </div>
+
+            <button type="button" id="btn-start" class="btn-primary">LƯU THÔNG TIN & VÀO THI</button>
+        </div>
+    </div>
+
+    <!-- MÀN HÌNH 2: LÀM BÀI THI -->
+    <div id="exam-screen" class="hidden">
+        <div class="sticky-bar">
+            <div class="sticky-inner">
+                <div class="status-row">
+                    <div class="student-tag" id="display-student">HS: ...</div>
+                    <div class="cheat-badge" id="cheat-counter">Rời màn hình: 0</div>
+                    <div class="timer-box" id="timer-display">15:00</div>
+                </div>
+                <div class="nav-grid" id="nav-grid"></div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="instruction-banner">
+                Mark the letter A, B, C, or D on your answer sheet to indicate the sentence that is closest in meaning to the given sentence or best combines each pair of sentences in the following questions.
+            </div>
+
+            <div id="questions-container"></div>
+
+            <button type="button" id="btn-submit" class="btn-primary" style="background: #15803d;">
+                NỘP BÀI & XEM ĐIỂM
+            </button>
+        </div>
+    </div>
+
+    <!-- MÀN HÌNH 3: KẾT QUẢ & GIẢI THÍCH CHI TIẾT -->
+    <div id="result-screen" class="container hidden">
+        <div class="score-hero">
+            <div style="font-size: 0.9rem; font-weight: 700; opacity: 0.9;">KẾT QUẢ BÀI LÀM CỦA BẠN</div>
+            <div class="score-number" id="final-score">0.0</div>
+            <div id="score-detail" style="font-size: 1rem; font-weight: 600;">Đúng 0/10 câu | Rời màn hình: 0 lần</div>
+            <div class="sync-status" id="sync-status">⏳ Đang gửi điểm về bảng điểm thầy Đặng Thanh Bình...</div>
+        </div>
+
+        <div class="card">
+            <h3 style="margin-bottom: 12px; color: var(--primary);">📋 ĐÁP ÁN & GIẢI THÍCH CHI TIẾT</h3>
+            <div id="review-container"></div>
+            <button type="button" onclick="resetForNewAttempt()" class="btn-primary" style="margin-top: 16px;">
+                LÀM LẠI ĐỀ MỚI (XÁO TRỘN LẠI CÂU HỎI)
+            </button>
+        </div>
+    </div>
+
+    <!-- CẢNH BÁO RỜI MÀN HÌNH -->
+    <div class="modal-overlay" id="warning-modal">
+        <div class="modal-box">
+            <div style="font-size: 2.5rem; margin-bottom: 8px;">🚨</div>
+            <h3 style="color: var(--danger); margin-bottom: 8px;">CẢNH BÁO RỜI PHÒNG THI!</h3>
+            <p style="font-size: 0.92rem; color: var(--muted); margin-bottom: 16px;">
+                Hệ thống phát hiện bạn vừa thoát khỏi màn hình làm bài hoặc chuyển sang ứng dụng khác. Hành động này đã được ghi vào báo cáo gửi giáo viên!
+            </p>
+            <button type="button" class="btn-primary" onclick="closeWarningModal()">TÔI ĐÃ HIỂU & TIẾP TỤC LÀM BÀI</button>
+        </div>
+    </div>
+
+    <script>
+        // LINK WEB APP GOOGLE SHEETS CỦA GV ĐẶNG THANH BÌNH
+        const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzlVev3kDo_vtzeR5XhHFKxUbkxozxTmd3EiLK0QPxnDInVtWAMejxLWQABUSW4J8PgcQ/exec";
+        const STORAGE_KEY = "DTB_K12_ON_HK1_DRAFT_V1";
+        const TOTAL_SECONDS = 15 * 60; // 15 phút
+
+        // NGÂN HÀNG 10 CÂU HỎI GỐC + ĐÁP ÁN ĐÚNG & GIẢI THÍCH CHI TIẾT
+        const RAW_QUESTIONS = [
+            {
+                id: 1,
+                stem: "This is the first time our school has organised a multicultural film week for Grade 12 students.",
+                options: [
+                    { text: "Our school did not organise a multicultural film week for Grade 12 students before.", isCorrect: false },
+                    { text: "Our school has never organised a multicultural film week for Grade 12 students before.", isCorrect: true },
+                    { text: "Our school used to organise a multicultural film week for Grade 12 students in the past.", isCorrect: false },
+                    { text: "Our school has organised a multicultural film week for Grade 12 students since last year.", isCorrect: false }
+                ],
+                explanation: "Cấu trúc tương đương: <b>This is the first time + S + have/has + V3/ed</b> = <b>S + have/has + never + V3/ed + before</b> (Đây là lần đầu tiên... = Trước đây chưa bao giờ...)."
+            },
+            {
+                id: 2,
+                stem: "Factory waste was discharged directly into the river without treatment. As a consequence, many aquatic species were wiped out.",
+                options: [
+                    { text: "Factory waste was discharged directly into the river without treatment, that wiped out many aquatic species.", isCorrect: false },
+                    { text: "Factory waste was discharged directly into the river without treatment, which wiping out many aquatic species.", isCorrect: false },
+                    { text: "Factory waste was discharged directly into the river without treatment, in which wiped out many aquatic species.", isCorrect: false },
+                    { text: "Factory waste was discharged directly into the river without treatment, which wiped out many aquatic species.", isCorrect: true }
+                ],
+                explanation: "Dùng đại từ quan hệ <b>, which + V (chia thì)</b> để thay thế cho cả mệnh đề đứng trước (chỉ hậu quả của sự việc). Loại phương án dùng <i>'that'</i> sau dấu phẩy, <i>'which wiping'</i> thiếu trợ động từ, và <i>'in which'</i> sai ngữ pháp."
+            },
+            {
+                id: 3,
+                stem: "Working night shifts regularly affected Nam's concentration in class. Because of this, he decided to switch to a weekend tutoring job.",
+                options: [
+                    { text: "Working night shifts regularly affected Nam's concentration in class; therefore, he decided to switch to a weekend tutoring job.", isCorrect: true },
+                    { text: "Working night shifts regularly affected Nam's concentration in class; however, he decided to switch to a weekend tutoring job.", isCorrect: false },
+                    { text: "Working night shifts regularly affected Nam's concentration in class; otherwise, he decided to switch to a weekend tutoring job.", isCorrect: false },
+                    { text: "Working night shifts regularly affected Nam's concentration in class; nevertheless, he decided to switch to a weekend tutoring job.", isCorrect: false }
+                ],
+                explanation: "<i>'Because of this'</i> diễn tả quan hệ nguyên nhân – kết quả, tương đương với trạng từ liên kết <b>therefore</b> (do đó, vì vậy). Các từ <i>however / nevertheless</i> (tuy nhiên) và <i>otherwise</i> (nếu không thì) sai nghĩa."
+            },
+            {
+                id: 4,
+                stem: "In some cultures, maintaining direct eye contact signals honesty. In other societies, however, it can be perceived as impolite.",
+                options: [
+                    { text: "Because maintaining direct eye contact signals honesty in some cultures, it can be perceived as impolite in other societies.", isCorrect: false },
+                    { text: "Unless maintaining direct eye contact signals honesty in some cultures, it can be perceived as impolite in other societies.", isCorrect: false },
+                    { text: "While maintaining direct eye contact signals honesty in some cultures, it can be perceived as impolite in other societies.", isCorrect: true },
+                    { text: "So that maintaining direct eye contact signals honesty in some cultures, it can be perceived as impolite in other societies.", isCorrect: false }
+                ],
+                explanation: "Hai câu mang ý nghĩa đối lập giữa các nền văn hóa (<i>however</i>). Liên từ <b>While</b> (trong khi) dùng ở đầu câu để nối hai mệnh đề tương phản một cách chính xác."
+            },
+            {
+                id: 5,
+                stem: "If high school students start exploring career options early, they will feel more confident when choosing a university major.",
+                options: [
+                    { text: "The earlier high school students start exploring career options, the more confident they will feel when choosing a university major.", isCorrect: true },
+                    { text: "The earliest high school students start exploring career options, the more confident they will feel when choosing a university major.", isCorrect: false },
+                    { text: "The earlier high school students start exploring career options, the more confidently they will feel when choosing a university major.", isCorrect: false },
+                    { text: "Earlier high school students start exploring career options, more confident they will feel when choosing a university major.", isCorrect: false }
+                ],
+                explanation: "Cấu trúc so sánh kép (Double Comparative): <b>The + so sánh hơn (earlier) + S + V, the + so sánh hơn (more confident) + S + V</b>. Lưu ý động từ nối <i>feel</i> đi với tính từ <i>confident</i> (không dùng trạng từ <i>confidently</i>)."
+            },
+            {
+                id: 6,
+                stem: "During Marie Curie's years of research on radioactivity, she discovered two previously unknown chemical elements.",
+                options: [
+                    { text: "While Marie Curie was conducting research on radioactivity, she discovered two previously unknown chemical elements.", isCorrect: true },
+                    { text: "While Marie Curie conducted research on radioactivity, she was discovering two previously unknown chemical elements.", isCorrect: false },
+                    { text: "When Marie Curie was discovering two previously unknown chemical elements, she conducted research on radioactivity.", isCorrect: false },
+                    { text: "Before Marie Curie was conducting research on radioactivity, she discovered two previously unknown chemical elements.", isCorrect: false }
+                ],
+                explanation: "Hành động nghiên cứu diễn ra liên tục trong một khoảng thời gian (quá khứ tiếp diễn: <b>was conducting</b>), thì một hành động khác xen vào (quá khứ đơn: <b>discovered</b>). Cấu trúc: <b>While + QKTD, QKĐ</b>."
+            },
+            {
+                id: 7,
+                stem: "Several coastal cafés have replaced plastic straws with reusable bamboo ones. That initiative sets an inspiring example for local tourists.",
+                options: [
+                    { text: "Several coastal cafés have replaced plastic straws with reusable bamboo ones, which set an inspiring example for local tourists.", isCorrect: false },
+                    { text: "Several coastal cafés have replaced plastic straws with reusable bamboo ones, what sets an inspiring example for local tourists.", isCorrect: false },
+                    { text: "Several coastal cafés have replaced plastic straws with reusable bamboo ones, which sets an inspiring example for local tourists.", isCorrect: true },
+                    { text: "Several coastal cafés have replaced plastic straws with reusable bamboo ones, whose sets an inspiring example for local tourists.", isCorrect: false }
+                ],
+                explanation: "Dùng mệnh đề quan hệ không xác định <b>, which + sets</b> (động từ chia số ít ở hiện tại đơn theo câu gốc <i>'That initiative sets...'</i>) để thay cho cả ý của mệnh đề phía trước."
+            },
+            {
+                id: 8,
+                stem: "Applicants must submit their portfolios before Friday afternoon. If they fail to do so, their applications will not be shortlisted.",
+                options: [
+                    { text: "Applicants must submit their portfolios before Friday afternoon; moreover, their applications will not be shortlisted.", isCorrect: false },
+                    { text: "Applicants must submit their portfolios before Friday afternoon; otherwise, their applications will not be shortlisted.", isCorrect: true },
+                    { text: "Applicants must submit their portfolios before Friday afternoon; therefore, their applications will not be shortlisted.", isCorrect: false },
+                    { text: "Applicants must submit their portfolios before Friday afternoon, however, their applications will not be shortlisted.", isCorrect: false }
+                ],
+                explanation: "<i>'If they fail to do so'</i> (Nếu không làm như vậy) tương đương với trạng từ liên kết <b>otherwise</b> (nếu không thì), đứng sau dấu chấm phẩy và trước dấu phẩy."
+            },
+            {
+                id: 9,
+                stem: "Minh took a short weekend course in graphic design. He wanted to qualify for a freelance position at a media agency.",
+                options: [
+                    { text: "Minh took a short weekend course in graphic design unless he could qualify for a freelance position at a media agency.", isCorrect: false },
+                    { text: "Minh took a short weekend course in graphic design whereas he could qualify for a freelance position at a media agency.", isCorrect: false },
+                    { text: "Minh took a short weekend course in graphic design even though he wanted to qualify for a freelance position at a media agency.", isCorrect: false },
+                    { text: "Minh took a short weekend course in graphic design so that he could qualify for a freelance position at a media agency.", isCorrect: true }
+                ],
+                explanation: "Câu thứ hai chỉ mục đích (<i>wanted to...</i>). Dùng mệnh đề chỉ mục đích <b>so that + S + could + V-inf</b> (để mà có thể...)."
+            },
+            {
+                id: 10,
+                stem: "Over the past decade, urban noise pollution in downtown districts has increased steadily.",
+                options: [
+                    { text: "Urban noise pollution in downtown districts has become more and more seriously over the past decade.", isCorrect: false },
+                    { text: "Urban noise pollution in downtown districts has become worse and worse over the past decade.", isCorrect: true },
+                    { text: "Urban noise pollution in downtown districts has become more bad and more bad over the past decade.", isCorrect: false },
+                    { text: "Urban noise pollution in downtown districts has become the worse and the worse over the past decade.", isCorrect: false }
+                ],
+                explanation: "Ô nhiễm tiếng ồn tăng dần đều nghĩa là ngày càng tệ hơn. Tính từ <i>bad</i> chuyển sang so sánh hơn là <i>worse</i>, áp dụng cấu trúc so sánh lũy tiến: <b>worse and worse</b> (ngày càng tệ hơn) sau động từ nối <i>become</i>."
+            }
+        ];
+
+        // BIẾN TRẠNG THÁI BÀI THI
+        let examState = {
+            started: false,
+            submitted: false,
+            hoTen: "",
+            lop: "",
+            endTime: null,
+            leaveCount: 0,
+            questions: [], // Mảng câu hỏi đã xáo trộn
+            answers: {}    // { questionId: selectedOptionIndex }
+        };
+
+        let timerInterval = null;
+        const LETTERS = ["A", "B", "C", "D"];
+
+        // HÀM XÁO TRỘN MẢNG (FISHER-YATES)
+        function shuffleArray(arr) {
+            const copy = JSON.parse(JSON.stringify(arr));
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        // LƯU NHÁP VÀO LOCALSTORAGE
+        function saveDraft() {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(examState));
+        }
+
+        // KHÔI PHỤC BÀI LÀM KHI TẢI LẠI TRANG
+        window.addEventListener("DOMContentLoaded", () => {
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (saved) {
+                try {
+                    const parsed = JSON.parse(saved);
+                    if (parsed && parsed.started && !parsed.submitted) {
+                        examState = parsed;
+                        startExamUI();
+                        return;
+                    }
+                } catch (e) {
+                    localStorage.removeItem(STORAGE_KEY);
+                }
+            }
+        });
+
+        // BẮT ĐẦU THI
+        document.getElementById("btn-start").addEventListener("click", () => {
+            const nameInput = document.getElementById("student-name").value.trim();
+            const classInput = document.getElementById("student-class").value.trim().toUpperCase();
+
+            if (!nameInput) {
+                alert("Vui lòng nhập Họ và Tên học sinh!");
+                document.getElementById("student-name").focus();
+                return;
+            }
+            if (!classInput) {
+                alert("Vui lòng nhập Lớp của bạn (VD: 12A9)!");
+                document.getElementById("student-class").focus();
+                return;
+            }
+
+            // Trộn ngẫu nhiên thứ tự câu hỏi và trộn ngẫu nhiên 4 lựa chọn trong từng câu
+            const shuffledQuestions = shuffleArray(RAW_QUESTIONS).map(q => ({
+                ...q,
+                options: shuffleArray(q.options)
+            }));
+
+            examState = {
+                started: true,
+                submitted: false,
+                hoTen: nameInput,
+                lop: classInput,
+                endTime: Date.now() + TOTAL_SECONDS * 1000,
+                leaveCount: 0,
+                questions: shuffledQuestions,
+                answers: {}
+            };
+
+            saveDraft();
+            startExamUI();
+        });
+
+        // HIỂN THỊ GIAO DIỆN LÀM BÀI
+        function startExamUI() {
+            document.getElementById("start-screen").classList.add("hidden");
+            document.getElementById("result-screen").classList.add("hidden");
+            document.getElementById("exam-screen").classList.remove("hidden");
+
+            document.getElementById("display-student").textContent = `${examState.hoTen} (${examState.lop})`;
+            updateCheatBadge();
+            renderNavAndQuestions();
+            startCountdown();
+        }
+
+        // VẼ THANH ĐIỀU HƯỚNG & DANH SÁCH CÂU HỎI
+        function renderNavAndQuestions() {
+            const navGrid = document.getElementById("nav-grid");
+            const qContainer = document.getElementById("questions-container");
+            navGrid.innerHTML = "";
+            qContainer.innerHTML = "";
+
+            examState.questions.forEach((q, idx) => {
+                const qNum = idx + 1;
+                const isAnswered = examState.answers[q.id] !== undefined;
+
+                // Nav Pill
+                const pill = document.createElement("button");
+                pill.type = "button";
+                pill.className = "nav-pill" + (isAnswered ? " answered" : "");
+                pill.id = `nav-pill-${q.id}`;
+                pill.textContent = qNum;
+                pill.onclick = () => {
+                    document.getElementById(`q-card-${q.id}`).scrollIntoView({ behavior: "smooth" });
+                };
+                navGrid.appendChild(pill);
+
+                // Question Card
+                const card = document.createElement("div");
+                card.className = "question-card";
+                card.id = `q-card-${q.id}`;
+
+                let optionsHTML = "";
+                q.options.forEach((opt, optIdx) => {
+                    const selectedClass = examState.answers[q.id] === optIdx ? " selected" : "";
+                    optionsHTML += `
+                        <button type="button" class="option-btn${selectedClass}" id="opt-${q.id}-${optIdx}" onclick="selectOption(${q.id}, ${optIdx})">
+                            <span class="opt-letter">${LETTERS[optIdx]}</span>
+                            <span>${opt.text}</span>
+                        </button>
+                    `;
+                });
+
+                card.innerHTML = `
+                    <div class="q-header">Question ${qNum}</div>
+                    <div class="q-stem">${q.stem}</div>
+                    <div class="options-list">${optionsHTML}</div>
+                `;
+                qContainer.appendChild(card);
+            });
+        }
+
+        // CHỌN ĐÁP ÁN & LƯU NHÁP TỨC THÌ
+        window.selectOption = function(questionId, optionIndex) {
+            if (examState.submitted) return;
+            examState.answers[questionId] = optionIndex;
+            saveDraft();
+
+            // Cập nhật giao diện nút chọn
+            for (let i = 0; i < 4; i++) {
+                const btn = document.getElementById(`opt-${questionId}-${i}`);
+                if (btn) {
+                    btn.classList.toggle("selected", i === optionIndex);
+                }
+            }
+
+            // Cập nhật thanh điều hướng
+            const pill = document.getElementById(`nav-pill-${questionId}`);
+            if (pill) pill.classList.add("answered");
+        };
+
+        // ĐỒNG HỒ ĐẾM NGƯỢC
+        function startCountdown() {
+            if (timerInterval) clearInterval(timerInterval);
+
+            function tick() {
+                const remainingMs = examState.endTime - Date.now();
+                const remainingSec = Math.max(0, Math.floor(remainingMs / 1000));
+
+                const mins = String(Math.floor(remainingSec / 60)).padStart(2, "0");
+                const secs = String(remainingSec % 60).padStart(2, "0");
+
+                const timerEl = document.getElementById("timer-display");
+                timerEl.textContent = `${mins}:${secs}`;
+
+                if (remainingSec <= 120) {
+                    timerEl.classList.add("urgent");
+                }
+
+                if (remainingSec <= 0) {
+                    clearInterval(timerInterval);
+                    submitExam(true);
+                }
+            }
+
+            tick();
+            timerInterval = setInterval(tick, 1000);
+        }
+
+        // CHỐNG GIAN LẬN: ĐẾM SỐ LẦN RỜI MÀN HÌNH / CHUYỂN TAB
+        document.addEventListener("visibilitychange", () => {
+            if (document.hidden && examState.started && !examState.submitted) {
+                examState.leaveCount += 1;
+                saveDraft();
+                updateCheatBadge();
+                document.getElementById("warning-modal").style.display = "flex";
+            }
+        });
+
+        function updateCheatBadge() {
+            const badge = document.getElementById("cheat-counter");
+            badge.textContent = `Rời màn hình: ${examState.leaveCount}`;
+            if (examState.leaveCount > 0) {
+                badge.classList.add("warned");
+            }
+        }
+
+        window.closeWarningModal = function() {
+            document.getElementById("warning-modal").style.display = "none";
+        };
+
+        // NÚT NỘP BÀI
+        document.getElementById("btn-submit").addEventListener("click", () => {
+            const answeredCount = Object.keys(examState.answers).length;
+            const totalCount = examState.questions.length;
+
+            if (answeredCount < totalCount) {
+                const confirmSubmit = confirm(`Bạn mới làm ${answeredCount}/${totalCount} câu. Bạn có chắc chắn muốn nộp bài ngay bây giờ không?`);
+                if (!confirmSubmit) return;
+            } else {
+                const confirmSubmit = confirm("Xác nhận nộp bài và gửi điểm về giáo viên?");
+                if (!confirmSubmit) return;
+            }
+
+            submitExam(false);
+        });
+
+        // CHẤM ĐIỂM, HIỂN THỊ GIẢI THÍCH & GỬI GOOGLE SHEETS
+        function submitExam(isAutoTimeout) {
+            if (examState.submitted) return;
+            examState.submitted = true;
+            if (timerInterval) clearInterval(timerInterval);
+            localStorage.removeItem(STORAGE_KEY);
+
+            let correctCount = 0;
+            const detailList = [];
+            const reviewContainer = document.getElementById("review-container");
+            reviewContainer.innerHTML = "";
+
+            examState.questions.forEach((q, idx) => {
+                const qNum = idx + 1;
+                const chosenIdx = examState.answers[q.id];
+                const correctIdx = q.options.findIndex(o => o.isCorrect);
+                const isRight = chosenIdx === correctIdx;
+
+                if (isRight) correctCount++;
+
+                const chosenLetter = chosenIdx !== undefined ? LETTERS[chosenIdx] : "Bỏ trống";
+                const correctLetter = LETTERS[correctIdx];
+                detailList.push(`C${q.id}:${chosenLetter}(${isRight ? "Đ" : "S"})`);
+
+                // Render từng câu giải thích chi tiết
+                let optsReviewHTML = "";
+                q.options.forEach((opt, oIdx) => {
+                    let cls = "option-btn";
+                    if (oIdx === correctIdx) cls += " review-correct";
+                    else if (oIdx === chosenIdx && !isRight) cls += " review-wrong";
+
+                    optsReviewHTML += `
+                        <div class="${cls}" style="cursor: default;">
+                            <span class="opt-letter">${LETTERS[oIdx]}</span>
+                            <span>${opt.text}</span>
+                        </div>
+                    `;
+                });
+
+                const reviewCard = document.createElement("div");
+                reviewCard.className = "question-card";
+                reviewCard.innerHTML = `
+                    <div class="q-header" style="color: ${isRight ? '#15803d' : '#b91c1c'};">
+                        Question ${qNum} — ${isRight ? '✅ CHÍNH XÁC' : `❌ SAI (Bạn chọn: ${chosenLetter} | Đáp án đúng: ${correctLetter})`}
+                    </div>
+                    <div class="q-stem">${q.stem}</div>
+                    <div class="options-list">${optsReviewHTML}</div>
+                    <div class="explanation-box">
+                        <strong>💡 Giải thích chi tiết:</strong> ${q.explanation}
+                    </div>
+                `;
+                reviewContainer.appendChild(reviewCard);
+            });
+
+            // Tính điểm thang 10
+            const score = ((correctCount / examState.questions.length) * 10).toFixed(1);
+
+            // Chuyển sang màn hình kết quả
+            document.getElementById("exam-screen").classList.add("hidden");
+            document.getElementById("warning-modal").style.display = "none";
+            document.getElementById("result-screen").classList.remove("hidden");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+
+            document.getElementById("final-score").textContent = `${score} điểm`;
+            document.getElementById("score-detail").textContent =
+                `Đúng ${correctCount}/${examState.questions.length} câu | Rời màn hình: ${examState.leaveCount} lần` +
+                (isAutoTimeout ? " (Hết giờ tự nộp)" : "");
+
+            // Gửi dữ liệu về Google Sheets Web App
+            sendResultToGoogleSheets({
+                hoTen: examState.hoTen,
+                lop: examState.lop,
+                diem: score,
+                soCauDung: `${correctCount}/${examState.questions.length}`,
+                soLanRoiManHinh: examState.leaveCount,
+                chiTiet: detailList.join(" | ")
+            });
+        }
+
+        async function sendResultToGoogleSheets(payload) {
+            const statusEl = document.getElementById("sync-status");
+            try {
+                await fetch(WEB_APP_URL, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: {
+                        "Content-Type": "text/plain;charset=utf-8"
+                    },
+                    body: JSON.stringify(payload)
+                });
+                statusEl.textContent = "✅ Đã gửi kết quả thành công về bảng điểm thầy Đặng Thanh Bình!";
+                statusEl.style.background = "#16a34a";
+            } catch (error) {
+                statusEl.textContent = "⚠️ Lỗi mạng khi gửi điểm! Hãy chụp màn hình kết quả này gửi thầy.";
+                statusEl.style.background = "#dc2626";
+            }
+        }
+
+        window.resetForNewAttempt = function() {
+            localStorage.removeItem(STORAGE_KEY);
+            location.reload();
+        };
+    </script>
+</body>
+</html>
+
